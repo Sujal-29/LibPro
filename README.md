@@ -1,64 +1,51 @@
-# My React App
+# LibPro Project
 
-This is a simple React application built with TypeScript. It serves as a template for creating new React projects.
+## Overview
+LibPro is an online book library application that allows users to upload, view, and manage a collection of books. The application provides a user-friendly interface for browsing books, viewing details, and accessing PDF files.
 
-## Table of Contents
+## Features
+- Upload books with metadata (title, author, publication year).
+- View a list of all books in the library.
+- Fetch and display book details.
+- Stream PDF files directly from the application.
 
-- [Installation](#installation)
-- [Usage](#usage)
-- [Folder Structure](#folder-structure)
-- [License](#license)
+## Tech Stack
+- **Frontend**: 
+  - React.js for building the user interface.
+  - React-PDF for rendering PDF files.
+
+- **Backend**: 
+  - Node.js with Express.js for handling API requests.
+  - PostgreSQL for database management.
+
+- **Database**: 
+  - PostgreSQL for storing book metadata and user information.
 
 ## Installation
+1. Clone the repository:
+   ```
+   git clone <your-repo-url>
+   ```
+2. Navigate to the project directory:
+   ```
+   cd LibPro
+   ```
+3. Install dependencies:
+   ```
+   npm install
+   ```
 
-To get started with this project, clone the repository and install the dependencies:
-
-```bash
-git clone <repository-url>
-cd my-react-app
-npm install
-```
+4. Start the server:
+   ```
+   npm start
+   ```
 
 ## Usage
+- Access the application in your web browser at `http://localhost:5000`.
+- Use the UI to upload and manage your book collection.
 
-To run the application in development mode, use the following command:
-
-```bash
-npm start
-```
-
-This will start the development server and open the application in your default web browser.
-
-To build the application for production, use:
-
-```bash
-npm run build
-```
-
-This will create an optimized build of the application in the `build` folder.
-
-## Folder Structure
-
-The project has the following structure:
-
-```
-my-react-app
-├── public
-│   ├── index.html          # Main HTML file
-│   └── manifest.json       # Metadata for the application
-├── src
-│   ├── components
-│   │   └── App.tsx        # Main App component
-│   ├── styles
-│   │   └── App.css        # Styles for the App component
-│   ├── index.tsx          # Entry point of the application
-│   ├── react-app-env.d.ts  # TypeScript definitions
-│   └── setupTests.ts      # Testing setup
-├── package.json            # npm configuration
-├── tsconfig.json          # TypeScript configuration
-└── README.md              # Project documentation
-```
+## Contributing
+Feel free to submit issues or pull requests for improvements and features.
 
 ## License
-
 This project is licensed under the MIT License.
